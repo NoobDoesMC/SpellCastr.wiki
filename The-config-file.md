@@ -75,3 +75,56 @@ tools: [bucket, diamond_hoe]
 ```
 
 --------------------------------------------------------------------------------
+
+# Items
+
+SpellCastr's `config.yml` stores all the definitions for custom items, and
+server admins can create custom items by either using the in-game commands that
+SpellCastr provides or by editing the `config.yml` file by hand.
+
+The below section aims to be a comprehensive overview of how items are stored
+and how they can be created within the `config.yml` file.
+
+## Identifying items
+
+So that SpellCastr can tell items apart, items must be given a unique identifier
+that will be used when making changes to or otherwise interacting with it.
+
+Luckily for us, this identifier is just a word, which means that you should give
+your items descriptive identifiers. For example, if you wanted to create a
+magic staff, a good identifier would be `magic_staff`.
+
+There aren't any restrictions on what you can make the identifier, as long as it
+isn't already the identifier of another item or spell.
+
+However, to make sure that you can use the in-game commands with the item, and
+to be stylistically consistent, we recommend you stick to the following rules:
+
+ - item identifiers should not contain spaces
+ - you should only use lowercase letters
+ - use underscores (`_`) to separate words
+ - avoid using numbers and any type of quote mark
+
+| Bad item id    | Good item id |
+|----------------|--------------|
+| wand1          | bronze_wand  |
+| wand2          | silver_wand  |
+| Wizard's staff | wizard_staff |
+
+In the configuration file, SpellCastr looks for item identifiers within the
+`items` associative array.
+
+This means that item identifiers should be given as keys like this:
+
+```yml
+items:
+  bronze_wand: # some stuff about the bronze wand item
+  silver_wand: # ditto for this interesting silver wand
+  golden_wand: # wow, I never actually noticed that 'bronze', 'silver' and
+               # 'golden' were the same length
+```
+
+`items` is a top-level associative array within the configuration file, and the
+code snippet above contains three item identifiers which can be used to define
+custom items.
+
