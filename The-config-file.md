@@ -4,6 +4,13 @@ spells and items you create and what they do.
 This configuration file can be found in your server's `plugins/SpellCastr/`
 directory, it is called `config.yml`.
 
+###### Table of Contents
+ - [Example config.yml](#example-configyml)
+ - [Syntax](#syntax)
+ - [Items](#items)
+    - [Identifying items](#identifying-items)
+    - [Naming items](#naming-items)
+
 --------------------------------------------------------------------------------
 
 # Example config.yml
@@ -127,4 +134,27 @@ items:
 `items` is a top-level associative array within the configuration file, and the
 code snippet above contains three item identifiers which can be used to define
 custom items.
+
+## Naming items
+
+The item's identifier does not in any way affect the users of the item, they can
+never see it.
+
+One of the things that they will be able to see though is the item's name, this
+is the value that will be displayed to the user when they switch to the item in
+their hotbar or when they hover over it in their inventories.
+
+Therefore, the item's name should be as descriptive as possible, and you can add
+as many embellishments as you want. Here's an example config file which includes
+an item and its display name:
+
+```yml
+items:
+  fire_wand:
+    name: &4The Wand of the Phoenix&r
+```
+
+Notice that the name is allowed to use ampersand formatting, these `&`-letter
+codes are the same ones used by many other plugins and can be used to style the
+item's name in a variety of different ways.
 
