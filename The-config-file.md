@@ -11,25 +11,25 @@ directory, it is called `config.yml`.
 Here's an example `config.yml` file:
 
 ```yml
-item:
+items:
   mjolnir:
-    name: "Mjølnir"
+    name: Mjølnir
     item:
-      id: "iron_shovel"
+      id: iron_shovel
     crafting:
-      - ["iron_block", "iron_ingot", "iron_block"]
-      - ["air", "wooden_stick", "air"]
-      - ["air", "wooden_stick", "air"]
+      - [iron_block, iron_ingot, iron_block]
+      - [air, wooden_stick, air]
+      - [air, wooden_stick, air]
     binds:
-      - "lightning"
-spell:
+      - lightning
+spells:
   lightning:
-    display: "LIGHTNING STRIKE"
+    display: LIGHTNING STRIKE
     scripts:
-      - script: "summon_at_target"
+      - script: summon_at_target
         options:
           entities:
-            - id: "lightning_strike"
+            - id: lightning_strike
           damage:
             amount: 10
             areaOfEffect: 2
@@ -41,4 +41,37 @@ left-clicking automatically uses that spell.
 
 --------------------------------------------------------------------------------
 
+# Syntax
 
+The `config.yml` file is written in a data-storage language called
+[YAML](http://yaml.org/).
+
+YAML's main data structure is called an associative array; this just means that
+data is stored in a `key: value` form, where a key is a word (like `name`) and
+a value is the piece of data that is stored in that key (e.g. the string
+`Mjølnir`.)
+
+Keys can also store another associative array! When this happens, whitespace
+indentation is used to separate the inner associative array from the outer one.
+SpellCastr uses an indentation of two spaces:
+
+```yml
+foodReviews:
+  spaghetti: 4
+  curry: 5
+  broccoli: 1
+```
+
+Another useful data format is the list. Lists can either use a hyphen
+character, `-`, and be written with one item-per-line, or they can include
+items between square brackets, `[]`:
+
+```yml
+blocks:
+  - obsidian
+  - diamond_ore
+
+tools: [bucket, diamond_hoe]
+```
+
+--------------------------------------------------------------------------------
