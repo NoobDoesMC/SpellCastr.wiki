@@ -4,7 +4,8 @@ spells and items you create and what they do.
 This configuration file can be found in your server's `plugins/SpellCastr/`
 directory, it is called `config.yml`.
 
-###### Table of Contents
+--------------------------------------------------------------------------------
+
  - [Example config.yml](#example-configyml)
  - [Syntax](#syntax)
  - [Items](#items)
