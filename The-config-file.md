@@ -159,3 +159,29 @@ Notice that the name is allowed to use ampersand formatting, these `&`-letter
 codes are the same ones used by many other plugins and can be used to style the
 item's name in a variety of different ways.
 
+## Setting vanilla item
+
+Of course, servers can't currently introduce new items into the game (however,
+it's possible to create the illusion of new items through clever usage of
+resource packs and item metadata.)
+
+Because this plugin isn't able to create a new in-game item for you custom item,
+you, as a user, have to specify the item that you want to represent the custom
+item.
+
+The vanilla item you choose is only used for the physical item it provides, by
+setting data values, damage values, and other metadata you can customise it
+however you want.
+
+You use the `item` associative array to set all information related to the
+item's vanilla representation:
+
+```yml
+items:
+  gold_axe:
+    name: Golden axe
+    item:
+      id: gold_axe
+      enchantments:
+```
+
