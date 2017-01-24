@@ -21,7 +21,7 @@ Here's an example `config.yml` file:
 ```yml
 items:
   mjolnir:
-    name: Mjølnir
+    display: Mjølnir
     item:
       id: iron_shovel
     crafting:
@@ -152,7 +152,7 @@ an item and its display name:
 ```yml
 items:
   fire_wand:
-    name: &4The Wand of the Phoenix&r
+    display: &4The Wand of the Phoenix&r
 ```
 
 Notice that the name is allowed to use ampersand formatting, these `&`-letter
