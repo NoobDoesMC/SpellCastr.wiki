@@ -33,14 +33,11 @@ items:
 spells:
   lightning:
     display: LIGHTNING STRIKE
-    scripts:
-      - script: summon_at_target
-        options:
-          entities:
-            - id: lightning_strike
-          damage:
-            amount: 10
-            areaOfEffect: 2
+    type: summoner
+      options:
+        entities:
+          - id: lightning_bolt
+        where: target
 ```
 
 The above file defines one item called mjolnir, and binds it to the lightning
